@@ -1,0 +1,5 @@
+{
+  "checkpoints": {
+    "LIVE-v2": { "url": "https://rcpch-census-platform-v2.greenrock-df7c746b.uksouth.azurecontainerapps.io/", "overdue": "10M" }
+  }
+}
